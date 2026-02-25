@@ -1,0 +1,22 @@
+{
+  "name": "movie-explorer-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sam6207/Movie-Explorer-App.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sam6207/Movie-Explorer-App/issues"
+  },
+  "homepage": "https://github.com/sam6207/Movie-Explorer-App#readme",
+  "dependencies": {
+    "react-router-dom": "^7.13.1"
+  }
+}
