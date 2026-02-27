@@ -6,7 +6,10 @@ return(
 
 <div>
 
-<img src={movie.Poster} width="150"/>
+<img
+src={movie.Poster !== "N/A" ? movie.Poster : ""}
+width="150"
+/>
 
 <h3>{movie.Title}</h3>
 

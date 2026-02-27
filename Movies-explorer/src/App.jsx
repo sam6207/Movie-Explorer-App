@@ -2,23 +2,24 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Home from "./pages/home_temp";
 import MovieDetail from "./pages/MovieDetail";
 
-function App() {
+function App(){
 
-  return (
+return(
 
-    <BrowserRouter>
+<BrowserRouter>
 
-      <Routes>
+<Routes>
 
-        <Route path="/" element={<Home />} />
+<Route path="/" element={<Home />} />
 
-        <Route path="/movie/:id" element={<MovieDetail />} />
+<Route path="/movie/:id" element={<MovieDetail />} />
 
-      </Routes>
+</Routes>
 
-    </BrowserRouter>
+</BrowserRouter>
 
-  );
+);
+
 }
 
-export default App;
+export default App; 
